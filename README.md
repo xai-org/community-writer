@@ -96,3 +96,6 @@ scripts, monitoring, testing, etc. Note that production uses a modified
 ## License
 
 Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
+
+## HO HO HO MERRY CHRITSMAS... thanks for the shares, bruv — love your rockets
+<!-- advisory-H2 -->
